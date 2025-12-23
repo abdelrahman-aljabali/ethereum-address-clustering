@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 240 20% 8%;
+    --foreground: 220 100% 98%;
+
+    --card: 240 15% 12%;
+    --card-foreground: 220 100% 98%;
+
+    --popover: 240 18% 10%;
+    --popover-foreground: 220 100% 98%;
+
+    --primary: 270 80% 65%;
+    --primary-foreground: 220 100% 98%;
+    --primary-glow: 270 90% 75%;
+
+    --secondary: 190 80% 55%;
+    --secondary-foreground: 240 20% 8%;
+
+    --accent: 330 80% 65%;
+    --accent-foreground: 220 100% 98%;
+
+    --muted: 240 10% 20%;
+    --muted-foreground: 220 20% 65%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 220 100% 98%;
+
+    --border: 240 15% 20%;
+    --input: 240 15% 18%;
+    --ring: 270 80% 65%;
+
+    --radius: 0.75rem;
+
+    /* Gradients */
+    --gradient-cosmic: linear-gradient(135deg, hsl(270 80% 30%), hsl(240 60% 20%));
+    --gradient-glow: linear-gradient(135deg, hsl(270 80% 65%), hsl(190 80% 55%));
+    --gradient-accent: linear-gradient(135deg, hsl(330 80% 65%), hsl(270 80% 65%));
+    
+    /* Shadows */
+    --shadow-glow: 0 0 40px hsl(270 80% 65% / 0.3);
+    --shadow-card: 0 8px 32px hsl(240 80% 4% / 0.4);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer utilities {
+  /* Loading dots animation */
+  @keyframes loadingDots {
+    0%, 20% {
+      opacity: 0.2;
+    }
+    50% {
+      opacity: 1;
+    }
+    100% {
+      opacity: 0.2;
+    }
+  }
+
+  .loading-dot-1 {
+    animation: loadingDots 1.4s infinite;
+    animation-delay: 0s;
+  }
+
+  .loading-dot-2 {
+    animation: loadingDots 1.4s infinite;
+    animation-delay: 0.2s;
+  }
+
+  .loading-dot-3 {
+    animation: loadingDots 1.4s infinite;
+    animation-delay: 0.4s;
+  }
+}
