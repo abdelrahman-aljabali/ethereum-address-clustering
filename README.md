@@ -4,6 +4,14 @@
 
 A research project by Abdelrahman Aljabali supervised by Mario Oettler at [Blockchain Competence Center Mittweida](https://blockchain.hs-mittweida.de/)
 
+## 🖼️ Screenshots
+
+### Landing Page
+![FlowSphere Interface](frontend/src/img/interface.png)
+
+### Clustering Visualization
+![Cluster Results](frontend/src/img/cluster_results.png)
+
 ---
 
 ## 🚀 Quick Start
@@ -141,9 +149,18 @@ GET /api/analyze?address=0x...
 
 - **Ethereum Address Clustering**: Analyze transaction patterns and cluster related addresses
 - **Fund Origin Tracking**: Trace the source of funds through the blockchain
-- **Interactive Visualization**: Zoom, pan, and explore address relationships
-- **Real-time Updates**: Get the latest blockchain data
+- **Interactive Visualization**: Zoom, pan, and explore address relationships with an intuitive bubble graph interface
+- **Real-time Updates**: Get the latest blockchain data from Etherscan API
 - **Token Analysis** *(Coming Soon)*: Comprehensive token holder network analysis
+
+### Visualization Features
+- **Color-coded Nodes**: 
+  - 🟡 Yellow: Analyzed Address
+  - 🟣 Purple: Deposit Addresses
+  - 🔵 Cyan: Exchange Wallets
+  - 🩷 Pink: Related Users
+- **Interactive Graph**: Click nodes to view detailed information, zoom and pan to explore connections
+- **Cluster Analysis**: View deposit addresses, related users, and exchange forwarding patterns
 
 ---
 
